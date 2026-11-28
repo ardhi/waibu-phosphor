@@ -174,6 +174,7 @@ export default {
   house: '',
   image: '',
   infinity: '',
+  intersect: '',
   italic: 'text-italic',
   journal: 'notebook',
   justify: 'text-align-justify',
