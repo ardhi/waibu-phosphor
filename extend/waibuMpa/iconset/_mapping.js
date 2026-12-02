@@ -173,6 +173,7 @@ export default {
   hourglass: '',
   house: '',
   image: '',
+  images: '',
   infinity: '',
   intersect: '',
   italic: 'text-italic',
